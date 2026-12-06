@@ -6,7 +6,7 @@
 
 Overview
 
-Equipment & Ship Variants introduces an expanded equipment and ship variant system to Galaxy on Fire 2 Unity Remake, adding greater variety to equipment selection, character progression, trading, and exploration while preserving the identity of the original game.
+Expanded Equipment & Ship Variants introduces an expanded equipment and ship variant system to Galaxy on Fire 2 Unity Remake, adding greater variety to equipment selection, character progression, trading, and exploration while preserving the identity of the original game.
 
 The mod covers all 151 equipment types and 59 player ships available in version 2026.12.02, including content introduced by the Unity Remake.
 
