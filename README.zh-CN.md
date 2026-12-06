@@ -6,7 +6,7 @@
 
 模组简介
 
-装备与飞船型号扩展（Equipment & Ship Variants）为 Galaxy on Fire 2 Unity Remake 引入更加丰富的装备与飞船型号体系，在保留原版游戏特色的基础上，拓展装备选择、成长路线、贸易与探索体验。
+装备与飞船衍生型号扩展（Expanded Equipment & Ship Variants）为 Galaxy on Fire 2 Unity Remake 引入更加丰富的装备与飞船型号体系，在保留原版游戏特色的基础上，拓展装备选择、成长路线、贸易与探索体验。
 
 本模组覆盖 2026.12.02 版本的全部 151 种装备和 59 种玩家飞船，包括 Unity 重制版新增内容。
 
