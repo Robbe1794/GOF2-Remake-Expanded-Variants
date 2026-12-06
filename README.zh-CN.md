@@ -1,4 +1,4 @@
-<h1 align="center">装备与飞船型号扩展</h1><p align="center">
+<h1 align="center">装备与飞船衍生型号扩展</h1><p align="center">
   Galaxy on Fire 2 Unity Remake 扩展模组
 </p><p align="center">
   <a href="README.md">English</a> | <strong>简体中文</strong>
