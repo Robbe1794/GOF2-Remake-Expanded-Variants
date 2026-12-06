@@ -1,4 +1,4 @@
-<h1 align="center">Equipment & Ship Variants</h1><p align="center">
+<h1 align="center">Expanded Equipment & Ship Variants</h1><p align="center">
   An expansion mod for Galaxy on Fire 2 Unity Remake
 </p><p align="center">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
